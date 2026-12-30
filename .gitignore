@@ -1,0 +1,8 @@
+.gauge/
+.idea/
+.vscode/
+*.iml
+target/
+gauge_bin/
+logs/
+reports/

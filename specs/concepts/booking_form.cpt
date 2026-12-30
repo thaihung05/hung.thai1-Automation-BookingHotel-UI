@@ -1,0 +1,45 @@
+# mở trang phòng <phòng> từ <ngày nhận> đến <ngày trả>
+* mở đường dẫn "/reservation/{phong}?checkin={nhan}&checkout={tra}" với các giá trị
+
+   |tên  |giá trị    |
+   |-----|-----------|
+   |phong|<phòng>    |
+   |nhan |<ngày nhận>|
+   |tra  |<ngày trả> |
+
+* chờ hiển thị button "Reserve Now"
+
+# mở form đặt phòng
+* bấm vào button "Reserve Now"
+* chờ hiển thị ô "Firstname"
+
+# mở form đặt phòng <phòng> từ <ngày nhận> đến <ngày trả>
+* mở trang phòng <phòng> từ <ngày nhận> đến <ngày trả>
+* mở form đặt phòng
+
+# nhập thông tin khách tên <tên> họ <họ> email <email> điện thoại <điện thoại>
+* nhập ô "Firstname" bằng <tên>
+* nhập ô "Lastname" bằng <họ>
+* nhập ô "Email" bằng <email>
+* nhập ô "Phone" bằng <điện thoại>
+
+# gửi yêu cầu đặt phòng
+* bấm vào button "Reserve Now"
+* chờ trang trả kết quả
+
+# gửi yêu cầu đặt phòng cho khách tên <tên> họ <họ> email <email> điện thoại <điện thoại>
+* nhập thông tin khách tên <tên> họ <họ> email <email> điện thoại <điện thoại>
+* gửi yêu cầu đặt phòng
+
+# gửi yêu cầu đặt phòng hai lần liên tiếp
+* bấm đúp vào button "Reserve Now"
+* chờ trang trả kết quả
+
+# hủy đặt phòng
+* bấm vào button "Cancel"
+* chờ ẩn ô "Firstname"
+
+# đặt thành công phòng <phòng> từ <ngày nhận> đến <ngày trả> cho khách <họ> <tên>
+* mở form đặt phòng <phòng> từ <ngày nhận> đến <ngày trả>
+* gửi yêu cầu đặt phòng cho khách tên <tên> họ <họ> email "khach@example.com" điện thoại "09012345678"
+* kiểm tra đặt phòng thành công từ <ngày nhận> đến <ngày trả>

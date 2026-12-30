@@ -1,0 +1,33 @@
+# kiểm tra đặt phòng thành công từ <ngày nhận> đến <ngày trả>
+* kiểm tra trang không bị sập
+* kiểm tra hiển thị "Booking Confirmed"
+* kiểm tra hiển thị khoảng ngày <ngày nhận> đến <ngày trả>
+
+# kiểm tra booking phòng <phòng> từ <ngày nhận> đến <ngày trả> đã được tạo
+* kiểm tra đặt phòng thành công từ <ngày nhận> đến <ngày trả>
+* kiểm tra lịch phòng <phòng> đã có khách từ <ngày nhận> đến <ngày trả>
+
+# kiểm tra đặt phòng bị từ chối
+* kiểm tra trang không bị sập
+* kiểm tra không hiển thị "Booking Confirmed"
+* kiểm tra hiển thị button "Cancel"
+* kiểm tra có thông báo lỗi
+
+# kiểm tra đặt phòng bị từ chối với lỗi <lỗi>
+* kiểm tra đặt phòng bị từ chối
+* kiểm tra chỉ có thông báo lỗi <lỗi>
+
+# kiểm tra form đang có tên <tên> họ <họ> email <email> điện thoại <điện thoại>
+* kiểm tra ô "Firstname" có giá trị <tên>
+* kiểm tra ô "Lastname" có giá trị <họ>
+* kiểm tra ô "Email" có giá trị <email>
+* kiểm tra ô "Phone" có giá trị <điện thoại>
+
+# kiểm tra form trống khi mở lại
+* mở form đặt phòng
+* kiểm tra form đang có tên "" họ "" email "" điện thoại ""
+
+# kiểm tra bảng giá <số đêm> đêm với phí dọn phòng <phí dọn phòng> và phí dịch vụ <phí dịch vụ>
+* kiểm tra dòng giá "Cleaning fee" là <phí dọn phòng>
+* kiểm tra dòng giá "Service fee" là <phí dịch vụ>
+* kiểm tra dòng giá "Total" bằng giá một đêm nhân <số đêm> cộng <phí dọn phòng> cộng <phí dịch vụ>
