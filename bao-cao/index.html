@@ -32,13 +32,13 @@
    
   <div class="report_chart">
     <div class="chart">
-      <svg id="pie-chart" data-results="2,2,0" data-total="4">
+      <svg id="pie-chart" data-results="3,2,0" data-total="5">
         <path class="status failed" />
-        <path class="shadow failed" data-status="failed"><title>Failed: 2/4</title></path>
+        <path class="shadow failed" data-status="failed"><title>Failed: 3/5</title></path>
         <path class="status passed" />
-        <path class="shadow passed" data-status="passed"><title>Passed: 2/4</title></path>
+        <path class="shadow passed" data-status="passed"><title>Passed: 2/5</title></path>
         <path class="status skipped" />
-        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/4</title></path>
+        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/5</title></path>
       </svg>
     </div>
   </div>
@@ -46,14 +46,14 @@
    
   <div class="report_test-results">
     <div class="report_test-result specs">
-        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">4</span></div>
-        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">2</span></div>
+        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">5</span></div>
+        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">3</span></div>
         <div class="pass spec-filter" data-status="passed" title="Filter passed specs"><span class="value">2</span></div>
         <div class="skip spec-filter" data-status="skipped" title="Filter skipped specs"><span class="value">0</span></div>
     </div>
     <div class="report_test-result scenarios">
-        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">35</span></div>
-        <div class="fail scenario-stats" data-status="failed"><span class="value">3</span></div>
+        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">38</span></div>
+        <div class="fail scenario-stats" data-status="failed"><span class="value">5</span></div>
         <div class="pass scenario-stats" data-status="passed"><span class="value">9</span></div>
         <div class="skip scenario-stats" data-status="skipped"><span class="value">0</span></div>
     </div>
@@ -69,15 +69,15 @@
     
     <li>
       <label>Success Rate </label>
-      <span>50%</span>
+      <span>40%</span>
     </li>
     <li>
       <label>Total Time </label>
-      <span>00:03:04</span>
+      <span>00:04:25</span>
     </li>
     <li>
       <label>Generated On </label>
-      <span>Dec 31, 2026 at 12:11am</span>
+      <span>Dec 31, 2026 at 11:00am</span>
     </li>
   </ul>
 
@@ -109,12 +109,12 @@
       <div id="listOfSpecifications">
         <ul id="scenarios" class="spec-list">
         
-          <a href="specs/booking_fail.html">
+          <a href="specs/booking_search.html">
             
               <li class="failed spec-name">
             
-              <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
-              <span id="time" class="time">00:01:43</span>
+              <span id="scenarioName" class="scenarioname">Không hiển thị phòng</span>
+              <span id="time" class="time">00:00:27</span>
             </li>
           </a>
           
@@ -123,7 +123,16 @@
               <li class="failed spec-name">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thành công</span>
-              <span id="time" class="time">00:01:01</span>
+              <span id="time" class="time">00:01:22</span>
+            </li>
+          </a>
+          
+          <a href="specs/booking_fail.html">
+            
+              <li class="failed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
+              <span id="time" class="time">00:01:44</span>
             </li>
           </a>
           
@@ -140,8 +149,8 @@
             
               <li class="passed spec-name">
             
-              <span id="scenarioName" class="scenarioname">Không tạo booking khi khách hủy</span>
-              <span id="time" class="time">00:00:11</span>
+              <span id="scenarioName" class="scenarioname">Không tạo booking</span>
+              <span id="time" class="time">00:00:12</span>
             </li>
           </a>
           

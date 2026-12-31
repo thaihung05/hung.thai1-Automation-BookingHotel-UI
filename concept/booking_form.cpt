@@ -9,6 +9,17 @@
 
 * chờ hiển thị button "Reserve Now"
 
+# tìm phòng trống từ <ngày nhận> đến <ngày trả>
+* mở trang chủ
+* nhập ngày "Check In" bằng <ngày nhận>
+* nhập ngày "Check Out" bằng <ngày trả>
+* bấm vào button "Check Availability"
+* chờ trang trả danh sách phòng
+
+# chọn phòng <phòng> trong danh sách
+* bấm Book now của phòng <phòng>
+* chờ hiển thị button "Reserve Now"
+
 # mở form đặt phòng
 * bấm vào button "Reserve Now"
 * chờ hiển thị ô "Firstname"

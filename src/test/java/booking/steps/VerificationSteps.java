@@ -32,6 +32,12 @@ public class VerificationSteps {
                 .withFailMessage("Trang đang hiện \"%s\"", text).isFalse();
     }
 
+    @Step("kiểm tra danh sách không có phòng <phòng>")
+    public void verifyRoomNotListed(String roomId) {
+        assertThat(page().disappears(WebPage.bookNow(roomId)))
+                .withFailMessage("Phòng %s đã có khách nhưng vẫn hiện trong danh sách", roomId).isTrue();
+    }
+
     @Step("kiểm tra hiển thị khoảng ngày <ngày nhận> đến <ngày trả>")
     public void verifyDates(String checkIn, String checkOut) {
         verifyText(Variables.dateOf(checkIn) + " - " + Variables.dateOf(checkOut));

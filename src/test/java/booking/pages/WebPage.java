@@ -4,12 +4,15 @@ import booking.support.Config;
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Keys;
+import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.List;
 
 public class WebPage {
@@ -20,6 +23,7 @@ public class WebPage {
     private static final By CRASH = By.xpath("//*[contains(text(),'This page couldn')]");
     private static final By PRICE_PER_NIGHT = By.xpath(
             "//span[normalize-space()='per night']/preceding-sibling::span");
+    private static final DateTimeFormatter DATE_FORMAT = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
     private final WebDriver driver;
     private final WebDriverWait wait;
@@ -35,6 +39,14 @@ public class WebPage {
 
     public static By field(String placeholder) {
         return By.cssSelector("input[placeholder='" + placeholder + "']");
+    }
+
+    public static By inputOf(String label) {
+        return By.xpath("//label[normalize-space()=\"" + label + "\"]/following-sibling::div//input");
+    }
+
+    public static By bookNow(String roomId) {
+        return By.cssSelector("#rooms a[href^='/reservation/" + roomId + "?']");
     }
 
     public static By text(String text) {
@@ -66,6 +78,27 @@ public class WebPage {
         WebElement input = ready(locator);
         input.sendKeys(Keys.chord(Keys.CONTROL, "a"), Keys.BACK_SPACE);
         input.sendKeys(value);
+    }
+
+    public void typeDate(By locator, LocalDate date) {
+        type(locator, date.format(DATE_FORMAT));
+        driver.findElement(locator).sendKeys(Keys.ESCAPE);
+        wait.until(ExpectedConditions.attributeToBe(locator, "value", date.format(DATE_FORMAT)));
+    }
+
+    public void waitForSearchResponse() {
+        wait.until(d -> ((JavascriptExecutor) d).executeScript(
+                "return performance.getEntriesByType('resource').some(r => r.name.includes('/room?checkin='))")
+                .equals(true));
+    }
+
+    public boolean disappears(By locator) {
+        try {
+            waitHidden(locator);
+            return true;
+        } catch (TimeoutException e) {
+            return false;
+        }
     }
 
     public void waitForResult(List<WebElement> oldAlerts) {

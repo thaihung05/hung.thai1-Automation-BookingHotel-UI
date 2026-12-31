@@ -16,13 +16,24 @@ tags: smoke
 * gửi yêu cầu đặt phòng cho khách tên "Minh" họ "Nguyen" email "minh@example.com" điện thoại "09012345678"
 * kiểm tra booking phòng "1" từ ":SC_ngayNhan" đến ":SC_ngayTra" đã được tạo
 
+## Khi chọn ngày và phòng từ trang chủ
+
+tags: smoke
+
+* chọn "2" đêm còn trống của phòng "1" và lưu ngày nhận vào ":SC_ngayNhan", ngày trả vào ":SC_ngayTra"
+* tìm phòng trống từ ":SC_ngayNhan" đến ":SC_ngayTra"
+* chọn phòng "1" trong danh sách
+* mở form đặt phòng
+* gửi yêu cầu đặt phòng cho khách tên "Minh" họ "Nguyen" email "minh@example.com" điện thoại "09012345678"
+* kiểm tra booking phòng "1" từ ":SC_ngayNhan" đến ":SC_ngayTra" đã được tạo
+
 ## Khi độ dài đúng bằng giới hạn
 
    |ghi chú            |tên               |họ                            |email           |điện thoại           |
    |-------------------|------------------|------------------------------|----------------|---------------------|
    |tên 3 ký tự        |Min               |Nguyen                        |minh@example.com|09012345678          |
    |tên 18 ký tự       |Minhminhminhminhmi|Nguyen                        |minh@example.com|09012345678          |
-   |họ 3 ký tự         |Minh              |Ngu                           |minh@example.com|09012345678          |
+   |họ 3 ký tự         |Minh              |Ngo                           |minh@example.com|09012345678          |
    |họ 30 ký tự        |Minh              |NguyenNguyenNguyenNguyenNguyen|minh@example.com|09012345678          |
    |điện thoại 11 ký tự|Minh              |Nguyen                        |minh@example.com|09012345679          |
    |điện thoại 21 ký tự|Minh              |Nguyen                        |minh@example.com|090123456789012345678|
@@ -56,8 +67,6 @@ tags: known-bug
 
 tags: known-bug
 
-Lấy 6 đêm còn trống liền nhau, ngày đầu tiên là ngày 0. Khách trước ở từ ngày 2 đến ngày 4.
-
    |ghi chú                       |khách sau nhận ngày|khách sau trả ngày|
    |------------------------------|-------------------|------------------|
    |nhận đúng ngày khách trước trả|4                  |6                 |
@@ -73,3 +82,6 @@ Lấy 6 đêm còn trống liền nhau, ngày đầu tiên là ngày 0. Khách t
 * gửi yêu cầu đặt phòng cho khách tên "Minh" họ "Nguyen" email "minh@example.com" điện thoại "09012345678"
 * kiểm tra booking phòng "3" từ ":SC_ngayNhan" đến ":SC_ngayTra" đã được tạo
 * kiểm tra lịch phòng "3" đã có khách từ ":SC_khachTruocNhan" đến ":SC_khachTruocTra"
+
+___
+* xóa các booking do scenario vừa tạo

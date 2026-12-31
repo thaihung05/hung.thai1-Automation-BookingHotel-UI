@@ -6,3 +6,4 @@ target/
 gauge_bin/
 logs/
 reports/
+env/default/admin.properties

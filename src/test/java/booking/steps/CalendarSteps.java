@@ -2,6 +2,7 @@ package booking.steps;
 
 import booking.driver.Browser;
 import booking.pages.RoomCalendar;
+import booking.support.CreatedBookings;
 import booking.support.FreeStayFinder;
 import booking.support.Variables;
 import com.thoughtworks.gauge.Gauge;
@@ -24,6 +25,7 @@ public class CalendarSteps {
         LocalDate checkIn = new FreeStayFinder(calendar()).find(roomId, nights);
         save(checkInVariable, checkIn);
         save(checkOutVariable, checkIn.plusDays(nights));
+        CreatedBookings.rememberStay(roomId, checkIn, checkIn.plusDays(nights));
     }
 
     @Step("tính ngày <ngày> cộng <số ngày> ngày và lưu vào <biến>")

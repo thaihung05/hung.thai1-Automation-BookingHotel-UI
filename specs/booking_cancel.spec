@@ -1,4 +1,4 @@
-# Không tạo booking khi khách hủy
+# Không tạo booking
 
 tags: ui, booking, cancel
 
@@ -21,3 +21,6 @@ tags: ui, booking, cancel
 * kiểm tra form trống khi mở lại
 * kiểm tra không có thông báo lỗi
 * kiểm tra lịch phòng "2" còn trống từ ":SC_ngayNhan" đến ":SC_ngayTra"
+
+___
+* xóa các booking do scenario vừa tạo

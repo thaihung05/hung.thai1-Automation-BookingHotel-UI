@@ -32,13 +32,13 @@
    
   <div class="report_chart">
     <div class="chart">
-      <svg id="pie-chart" data-results="2,2,0" data-total="4">
+      <svg id="pie-chart" data-results="3,2,0" data-total="5">
         <path class="status failed" />
-        <path class="shadow failed" data-status="failed"><title>Failed: 2/4</title></path>
+        <path class="shadow failed" data-status="failed"><title>Failed: 3/5</title></path>
         <path class="status passed" />
-        <path class="shadow passed" data-status="passed"><title>Passed: 2/4</title></path>
+        <path class="shadow passed" data-status="passed"><title>Passed: 2/5</title></path>
         <path class="status skipped" />
-        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/4</title></path>
+        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/5</title></path>
       </svg>
     </div>
   </div>
@@ -46,14 +46,14 @@
    
   <div class="report_test-results">
     <div class="report_test-result specs">
-        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">4</span></div>
-        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">2</span></div>
+        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">5</span></div>
+        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">3</span></div>
         <div class="pass spec-filter" data-status="passed" title="Filter passed specs"><span class="value">2</span></div>
         <div class="skip spec-filter" data-status="skipped" title="Filter skipped specs"><span class="value">0</span></div>
     </div>
     <div class="report_test-result scenarios">
-        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">35</span></div>
-        <div class="fail scenario-stats" data-status="failed"><span class="value">3</span></div>
+        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">38</span></div>
+        <div class="fail scenario-stats" data-status="failed"><span class="value">5</span></div>
         <div class="pass scenario-stats" data-status="passed"><span class="value">9</span></div>
         <div class="skip scenario-stats" data-status="skipped"><span class="value">0</span></div>
     </div>
@@ -69,15 +69,15 @@
     
     <li>
       <label>Success Rate </label>
-      <span>50%</span>
+      <span>40%</span>
     </li>
     <li>
       <label>Total Time </label>
-      <span>00:03:04</span>
+      <span>00:04:25</span>
     </li>
     <li>
       <label>Generated On </label>
-      <span>Dec 31, 2026 at 12:11am</span>
+      <span>Dec 31, 2026 at 11:00am</span>
     </li>
   </ul>
 
@@ -114,12 +114,12 @@
       <div id="listOfSpecifications">
         <ul id="scenarios" class="spec-list">
         
-          <a href="booking_fail.html">
+          <a href="booking_search.html">
             
               <li class="failed spec-name">
             
-              <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
-              <span id="time" class="time">00:01:43</span>
+              <span id="scenarioName" class="scenarioname">Không hiển thị phòng</span>
+              <span id="time" class="time">00:00:27</span>
             </li>
           </a>
           
@@ -128,7 +128,16 @@
               <li class="failed spec-name selected">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thành công</span>
-              <span id="time" class="time">00:01:01</span>
+              <span id="time" class="time">00:01:22</span>
+            </li>
+          </a>
+          
+          <a href="booking_fail.html">
+            
+              <li class="failed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
+              <span id="time" class="time">00:01:44</span>
             </li>
           </a>
           
@@ -145,8 +154,8 @@
             
               <li class="passed spec-name">
             
-              <span id="scenarioName" class="scenarioname">Không tạo booking khi khách hủy</span>
-              <span id="time" class="time">00:00:11</span>
+              <span id="scenarioName" class="scenarioname">Không tạo booking</span>
+              <span id="time" class="time">00:00:12</span>
             </li>
           </a>
           
@@ -164,7 +173,7 @@
         <h3 class="spec-head" title="D:\.WorkSpace\booking-ui-automation\booking-ui-automation\specs\booking_success.spec">Đặt phòng thành công</h3>
         <div class="hidden report_test-results" alt="Scenarios" title="Scenarios">
           <ul>
-            <li class="fail"><span class="value">1</span><span class="txt">Failed</span></li>
+            <li class="fail"><span class="value">2</span><span class="txt">Failed</span></li>
             <li class="pass"><span class="value">11</span><span class="txt">Passed</span></li>
             <li class="skip"><span class="value">0</span><span class="txt">Skipped</span></li>
           </ul>
@@ -178,7 +187,7 @@
               <i class="fa fa-clipboard" aria-hidden="true" title="Copy to Clipboard"></i>
           </button>
         </div>
-        <span class="time">00:01:01</span>
+        <span class="time">00:01:22</span>
       </div>
 
 	
@@ -216,6 +225,1681 @@
 
       
         
+        
+	
+  
+    <div class="scenario-container failed">
+      
+  
+
+	
+  <div class="scenario-head">
+    <h3 class="head borderBottom">Khi bấm gửi nhiều lần, chỉ tạo một booking</h3>
+    
+    <span class="time">00:00:05</span>
+
+	
+  
+    <div class="tags scenario_tags contentSection">
+      <strong>Tags:</strong>
+      
+        <span> known-bug</span>
+      
+    </div>
+  
+
+	</div>
+  
+  
+
+  
+  
+
+  
+	
+
+  
+  
+    
+  
+    <span></span>
+  
+
+  
+    
+  
+    <span></span>
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:02</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chọn 
+      </span>
+    
+  
+    
+      <span class="parameter">"2"</span>
+    
+  
+    
+      <span>
+         đêm còn trống của phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"3"</span>
+    
+  
+    
+      <span>
+         và lưu ngày nhận vào 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+        , ngày trả vào 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>:SC_ngayNhan = 2027-09-16</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-09-18</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        mở form đặt phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"3"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        mở trang phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"3"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        mở đường dẫn 
+      </span>
+    
+  
+    
+      <span class="parameter">"/reservation/{phong}?checkin={nhan}&amp;checkout={tra}"</span>
+    
+  
+    
+      <span>
+         với các giá trị 
+      </span>
+    
+  
+    
+      <div class="inline-table">
+        <div>
+          <table>
+  <tr>
+    <th>tên</th><th>giá trị</th>
+  </tr>
+  <tbody>
+    
+    <tr><td>phong</td><td>3</td></tr>
+    
+    <tr><td>nhan</td><td>:SC_ngayNhan</td></tr>
+    
+    <tr><td>tra</td><td>:SC_ngayTra</td></tr>
+    
+  </tbody>
+</table>
+
+        </div>
+      </div>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ hiển thị button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        mở form đặt phòng
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm vào button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ hiển thị ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Firstname"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        nhập thông tin khách tên 
+      </span>
+    
+  
+    
+      <span class="parameter">"Minh"</span>
+    
+  
+    
+      <span>
+         họ 
+      </span>
+    
+  
+    
+      <span class="parameter">"Nguyen"</span>
+    
+  
+    
+      <span>
+         email 
+      </span>
+    
+  
+    
+      <span class="parameter">"minh@example.com"</span>
+    
+  
+    
+      <span>
+         điện thoại 
+      </span>
+    
+  
+    
+      <span class="parameter">"09012345678"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Firstname"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Minh"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Lastname"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Nguyen"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Email"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"minh@example.com"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Phone"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"09012345678"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        gửi yêu cầu đặt phòng hai lần liên tiếp
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm đúp vào button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ trang trả kết quả
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info failed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        kiểm tra booking phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"3"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+    
+      <span>
+         đã được tạo
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info failed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        kiểm tra đặt phòng thành công từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info failed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra trang không bị sập
+      </span>
+    
+  
+  </div>
+
+  
+    
+        
+  <div class="error-container failed">
+    <div class="exception-container">
+      <div class="exception">
+        <h4 class="error-message">
+          <pre>java.lang.AssertionError: Trang bị sập, hiện &#34;This page couldn&#39;t load&#34; thay vì kết quả đặt phòng</pre>
+        </h4>
+        <pre class="stacktrace">java.lang.AssertionError: Trang bị sập, hiện &#34;This page couldn&#39;t load&#34; thay vì kết quả đặt phòng<br/>	at booking.steps.VerificationSteps.verifyNotCrashed(VerificationSteps.java:20)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:565)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)<br/>	at java.base/java.lang.Thread.run(Thread.java:1516)<br/></pre>
+      </div>
+      
+         <div class="screenshot-container">
+          <div class="screenshot">
+            <a href="../images/screenshot-9273ebc4-15f9-4640-b0ee-16507f7253c2.png" rel="lightbox">
+              <img src="../images/screenshot-9273ebc4-15f9-4640-b0ee-16507f7253c2.png" class="screenshot-thumbnail" />
+            </a>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info not-executed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị 
+      </span>
+    
+  
+    
+      <span class="parameter">"Booking Confirmed"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info not-executed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị khoảng ngày 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info not-executed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra lịch phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"3"</span>
+    
+  
+    
+      <span>
+         đã có khách từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
+
+  
+  
+
+  
+  
+
+  
+	
+	</div>
+
+      
+        
           
   
     <table class="data-table scenario-data-table">
@@ -250,7 +1934,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi liền ngày với khách khác</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:09</span>
 
 	
   
@@ -282,8 +1966,7 @@
   
     
   
-    <span><p>Lấy 6 đêm còn trống liền nhau, ngày đầu tiên là ngày 0. Khách trước ở từ ngày 2 đến ngày 4.</p>
-</span>
+    <span></span>
   
 
   
@@ -371,8 +2054,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayDau = 2027-05-07</p>
- </div><div class="step-message"><p>:SC_ngayCuoi = 2027-05-13</p>
+        <div class="step-message"><p>:SC_ngayDau = 2027-05-19</p>
+ </div><div class="step-message"><p>:SC_ngayCuoi = 2027-05-25</p>
  </div>
       </div>
     </div>
@@ -467,7 +2150,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_khachTruocNhan = 2027-05-09</p>
+        <div class="step-message"><p>:SC_khachTruocNhan = 2027-05-21</p>
  </div>
       </div>
     </div>
@@ -562,7 +2245,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_khachTruocTra = 2027-05-11</p>
+        <div class="step-message"><p>:SC_khachTruocTra = 2027-05-23</p>
  </div>
       </div>
     </div>
@@ -657,7 +2340,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-05-11</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-05-23</p>
  </div>
       </div>
     </div>
@@ -752,7 +2435,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayTra = 2027-05-13</p>
+        <div class="step-message"><p>:SC_ngayTra = 2027-05-25</p>
  </div>
       </div>
     </div>
@@ -3762,6 +5445,79 @@
 
   
   
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 2 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
 
   
   
@@ -3790,7 +5546,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi liền ngày với khách khác</h3>
     
-    <span class="time">00:00:05</span>
+    <span class="time">00:00:06</span>
 
 	
   
@@ -3822,8 +5578,7 @@
   
     
   
-    <span><p>Lấy 6 đêm còn trống liền nhau, ngày đầu tiên là ngày 0. Khách trước ở từ ngày 2 đến ngày 4.</p>
-</span>
+    <span></span>
   
 
   
@@ -3911,8 +5666,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayDau = 2027-12-11</p>
- </div><div class="step-message"><p>:SC_ngayCuoi = 2027-12-17</p>
+        <div class="step-message"><p>:SC_ngayDau = 2027-05-19</p>
+ </div><div class="step-message"><p>:SC_ngayCuoi = 2027-05-25</p>
  </div>
       </div>
     </div>
@@ -4007,7 +5762,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_khachTruocNhan = 2027-12-13</p>
+        <div class="step-message"><p>:SC_khachTruocNhan = 2027-05-21</p>
  </div>
       </div>
     </div>
@@ -4102,7 +5857,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_khachTruocTra = 2027-12-15</p>
+        <div class="step-message"><p>:SC_khachTruocTra = 2027-05-23</p>
  </div>
       </div>
     </div>
@@ -4197,7 +5952,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-12-11</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-05-19</p>
  </div>
       </div>
     </div>
@@ -4292,7 +6047,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayTra = 2027-12-13</p>
+        <div class="step-message"><p>:SC_ngayTra = 2027-05-21</p>
  </div>
       </div>
     </div>
@@ -4858,7 +6613,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -6961,8 +8716,8 @@
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-a8c71742-200a-434e-99f4-6ac79e6c7c36.png" rel="lightbox">
-              <img src="../images/screenshot-a8c71742-200a-434e-99f4-6ac79e6c7c36.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-2318af13-e368-4ba1-ae13-27d0668cf260.png" rel="lightbox">
+              <img src="../images/screenshot-2318af13-e368-4ba1-ae13-27d0668cf260.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -7324,6 +9079,79 @@
 
   
   
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
 
   
   
@@ -7346,11 +9174,18 @@
 
 	
   <div class="scenario-head">
-    <h3 class="head borderBottom">Khi sửa thông tin sai rồi gửi lại</h3>
+    <h3 class="head borderBottom">Khi chọn ngày và phòng từ trang chủ</h3>
     
-    <span class="time">00:00:05</span>
+    <span class="time">00:00:08</span>
 
 	
+  
+    <div class="tags scenario_tags contentSection">
+      <strong>Tags:</strong>
+      
+        <span> smoke</span>
+      
+    </div>
   
 
 	</div>
@@ -7364,6 +9199,12 @@
 	
 
   
+  
+    
+  
+    <span></span>
+  
+
   
     
   
@@ -7449,8 +9290,2014 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-04-08</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-04-10</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-05-06</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-05-08</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:02</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        tìm phòng trống từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        mở trang chủ
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ngày 
+      </span>
+    
+  
+    
+      <span class="parameter">"Check In"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ngày 
+      </span>
+    
+  
+    
+      <span class="parameter">"Check Out"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm vào button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Check Availability"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ trang trả danh sách phòng
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        chọn phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+    
+      <span>
+         trong danh sách
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm Book now của phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ hiển thị button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        mở form đặt phòng
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm vào button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ hiển thị ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Firstname"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        gửi yêu cầu đặt phòng cho khách tên 
+      </span>
+    
+  
+    
+      <span class="parameter">"Minh"</span>
+    
+  
+    
+      <span>
+         họ 
+      </span>
+    
+  
+    
+      <span class="parameter">"Nguyen"</span>
+    
+  
+    
+      <span>
+         email 
+      </span>
+    
+  
+    
+      <span class="parameter">"minh@example.com"</span>
+    
+  
+    
+      <span>
+         điện thoại 
+      </span>
+    
+  
+    
+      <span class="parameter">"09012345678"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        nhập thông tin khách tên 
+      </span>
+    
+  
+    
+      <span class="parameter">"Minh"</span>
+    
+  
+    
+      <span>
+         họ 
+      </span>
+    
+  
+    
+      <span class="parameter">"Nguyen"</span>
+    
+  
+    
+      <span>
+         email 
+      </span>
+    
+  
+    
+      <span class="parameter">"minh@example.com"</span>
+    
+  
+    
+      <span>
+         điện thoại 
+      </span>
+    
+  
+    
+      <span class="parameter">"09012345678"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Firstname"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Minh"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Lastname"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Nguyen"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Email"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"minh@example.com"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập ô 
+      </span>
+    
+  
+    
+      <span class="parameter">"Phone"</span>
+    
+  
+    
+      <span>
+         bằng 
+      </span>
+    
+  
+    
+      <span class="parameter">"09012345678"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        gửi yêu cầu đặt phòng
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm vào button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chờ trang trả kết quả
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        kiểm tra booking phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+    
+      <span>
+         đã được tạo
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        kiểm tra đặt phòng thành công từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra trang không bị sập
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị 
+      </span>
+    
+  
+    
+      <span class="parameter">"Booking Confirmed"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị khoảng ngày 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra lịch phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+    
+      <span>
+         đã có khách từ 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
+
+  
+  
+
+  
+  
+
+  
+	
+	</div>
+
+      
+        
+        
+	
+  
+    <div class="scenario-container passed">
+      
+  
+
+	
+  <div class="scenario-head">
+    <h3 class="head borderBottom">Khi sửa thông tin sai rồi gửi lại</h3>
+    
+    <span class="time">00:00:07</span>
+
+	
+  
+
+	</div>
+  
+  
+
+  
+  
+
+  
+	
+
+  
+  
+    
+  
+    <span></span>
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:02</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        chọn 
+      </span>
+    
+  
+    
+      <span class="parameter">"2"</span>
+    
+  
+    
+      <span>
+         đêm còn trống của phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+    
+      <span>
+         và lưu ngày nhận vào 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayNhan"</span>
+    
+  
+    
+      <span>
+        , ngày trả vào 
+      </span>
+    
+  
+    
+      <span class="parameter">":SC_ngayTra"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>:SC_ngayNhan = 2027-12-11</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-12-13</p>
  </div>
       </div>
     </div>
@@ -9611,67 +13458,8 @@
 
   
   
-
-  
-  
-
-  
-  
-
-  
-	
-	</div>
-
+    <div class="context-step">
       
-        
-        
-	
-  
-    <div class="scenario-container passed">
-      
-  
-
-	
-  <div class="scenario-head">
-    <h3 class="head borderBottom">Khi bấm gửi nhiều lần, chỉ tạo một booking</h3>
-    
-    <span class="time">00:00:06</span>
-
-	
-  
-    <div class="tags scenario_tags contentSection">
-      <strong>Tags:</strong>
-      
-        <span> known-bug</span>
-      
-    </div>
-  
-
-	</div>
-  
-  
-
-  
-  
-
-  
-	
-
-  
-  
-    
-  
-    <span></span>
-  
-
-  
-    
-  
-    <span></span>
-  
-
-  
-    
   
     
   
@@ -9679,7 +13467,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
+      <span class="time">Execution Time : 00:00:00</span>
     </h5>
   
   <div class="step-info passed">
@@ -9702,42 +13490,8 @@
   
     
       <span>
-        chọn 
+        xóa các booking do scenario vừa tạo
       </span>
-    
-  
-    
-      <span class="parameter">"2"</span>
-    
-  
-    
-      <span>
-         đêm còn trống của phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"3"</span>
-    
-  
-    
-      <span>
-         và lưu ngày nhận vào 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-        , ngày trả vào 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
     
   
   </div>
@@ -9749,8 +13503,7 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2028-01-22</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2028-01-24</p>
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
  </div>
       </div>
     </div>
@@ -9776,1420 +13529,7 @@
 
   
 
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        mở form đặt phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"3"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        mở trang phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"3"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        mở đường dẫn 
-      </span>
-    
-  
-    
-      <span class="parameter">"/reservation/{phong}?checkin={nhan}&amp;checkout={tra}"</span>
-    
-  
-    
-      <span>
-         với các giá trị 
-      </span>
-    
-  
-    
-      <div class="inline-table">
-        <div>
-          <table>
-  <tr>
-    <th>tên</th><th>giá trị</th>
-  </tr>
-  <tbody>
-    
-    <tr><td>phong</td><td>3</td></tr>
-    
-    <tr><td>nhan</td><td>:SC_ngayNhan</td></tr>
-    
-    <tr><td>tra</td><td>:SC_ngayTra</td></tr>
-    
-  </tbody>
-</table>
-
-        </div>
-      </div>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        chờ hiển thị button 
-      </span>
-    
-  
-    
-      <span class="parameter">"Reserve Now"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        mở form đặt phòng
-      </span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        bấm vào button 
-      </span>
-    
-  
-    
-      <span class="parameter">"Reserve Now"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        chờ hiển thị ô 
-      </span>
-    
-  
-    
-      <span class="parameter">"Firstname"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        nhập thông tin khách tên 
-      </span>
-    
-  
-    
-      <span class="parameter">"Minh"</span>
-    
-  
-    
-      <span>
-         họ 
-      </span>
-    
-  
-    
-      <span class="parameter">"Nguyen"</span>
-    
-  
-    
-      <span>
-         email 
-      </span>
-    
-  
-    
-      <span class="parameter">"minh@example.com"</span>
-    
-  
-    
-      <span>
-         điện thoại 
-      </span>
-    
-  
-    
-      <span class="parameter">"09012345678"</span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        nhập ô 
-      </span>
-    
-  
-    
-      <span class="parameter">"Firstname"</span>
-    
-  
-    
-      <span>
-         bằng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Minh"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        nhập ô 
-      </span>
-    
-  
-    
-      <span class="parameter">"Lastname"</span>
-    
-  
-    
-      <span>
-         bằng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Nguyen"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        nhập ô 
-      </span>
-    
-  
-    
-      <span class="parameter">"Email"</span>
-    
-  
-    
-      <span>
-         bằng 
-      </span>
-    
-  
-    
-      <span class="parameter">"minh@example.com"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        nhập ô 
-      </span>
-    
-  
-    
-      <span class="parameter">"Phone"</span>
-    
-  
-    
-      <span>
-         bằng 
-      </span>
-    
-  
-    
-      <span class="parameter">"09012345678"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        gửi yêu cầu đặt phòng hai lần liên tiếp
-      </span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        bấm đúp vào button 
-      </span>
-    
-  
-    
-      <span class="parameter">"Reserve Now"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        chờ trang trả kết quả
-      </span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        kiểm tra booking phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"3"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-    
-      <span>
-         đã được tạo
-      </span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        kiểm tra đặt phòng thành công từ 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra trang không bị sập
-      </span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra hiển thị 
-      </span>
-    
-  
-    
-      <span class="parameter">"Booking Confirmed"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra hiển thị khoảng ngày 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra lịch phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"3"</span>
-    
-  
-    
-      <span>
-         đã có khách từ 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayNhan"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">":SC_ngayTra"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
+    </div>
   
 
   
@@ -11358,8 +13698,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2028-01-16</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2028-01-17</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-08-14</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-08-15</p>
  </div>
       </div>
     </div>
@@ -11849,7 +14189,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -12870,6 +15210,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -13019,8 +15432,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-08-25</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-08-28</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-05-09</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-05-12</p>
  </div>
       </div>
     </div>
@@ -13510,7 +15923,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -14532,6 +16945,79 @@
 
   
   
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
 
   
   
@@ -14565,7 +17051,7 @@
         
           <tr class="row-selector passed" data-scenario-row-index='2'>
           
-            <td>họ 3 ký tự</td><td>Minh</td><td>Ngu</td><td>minh@example.com</td><td>09012345678</td>
+            <td>họ 3 ký tự</td><td>Minh</td><td>Ngo</td><td>minh@example.com</td><td>09012345678</td>
         </tr>
         
           <tr class="row-selector passed" data-scenario-row-index='3'>
@@ -14599,7 +17085,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi độ dài đúng bằng giới hạn</h3>
     
-    <span class="time">00:00:03</span>
+    <span class="time">00:00:04</span>
 
 	
   
@@ -14636,7 +17122,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -14706,8 +17192,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-06-12</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-06-13</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-12-19</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-12-20</p>
  </div>
       </div>
     </div>
@@ -15197,7 +17683,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -16064,6 +18550,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -16200,8 +18759,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-08-29</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-08-30</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-04-17</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-04-18</p>
  </div>
       </div>
     </div>
@@ -16691,7 +19250,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -17558,6 +20117,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -17587,7 +20219,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi độ dài đúng bằng giới hạn</h3>
     
-    <span class="time">00:00:03</span>
+    <span class="time">00:00:05</span>
 
 	
   
@@ -17624,7 +20256,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -17694,8 +20326,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-06-06</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-06-07</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-09-08</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-09-09</p>
  </div>
       </div>
     </div>
@@ -18185,7 +20817,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -18215,7 +20847,7 @@
     
   
     
-      <span class="parameter">"Ngu"</span>
+      <span class="parameter">"Ngo"</span>
     
   
     
@@ -18281,7 +20913,7 @@
     
   
     
-      <span class="parameter">"Ngu"</span>
+      <span class="parameter">"Ngo"</span>
     
   
     
@@ -18432,7 +21064,7 @@
     
   
     
-      <span class="parameter">"Ngu"</span>
+      <span class="parameter">"Ngo"</span>
     
   
   </div>
@@ -19052,6 +21684,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -19081,7 +21786,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi độ dài đúng bằng giới hạn</h3>
     
-    <span class="time">00:00:04</span>
+    <span class="time">00:00:06</span>
 
 	
   
@@ -19118,7 +21823,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -19188,8 +21893,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-07-21</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-07-22</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-10-09</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-10-10</p>
  </div>
       </div>
     </div>
@@ -19224,7 +21929,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -19679,7 +22384,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -20546,6 +23251,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -20575,7 +23353,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi độ dài đúng bằng giới hạn</h3>
     
-    <span class="time">00:00:03</span>
+    <span class="time">00:00:06</span>
 
 	
   
@@ -20612,7 +23390,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -20682,8 +23460,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-02-23</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-02-24</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-09-20</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-09-21</p>
  </div>
       </div>
     </div>
@@ -20718,7 +23496,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -21173,7 +23951,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -22040,6 +24818,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   
@@ -22069,7 +24920,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi độ dài đúng bằng giới hạn</h3>
     
-    <span class="time">00:00:03</span>
+    <span class="time">00:00:05</span>
 
 	
   
@@ -22176,8 +25027,8 @@
     <div class="message-container">
       <i class="fa fa-minus-square" aria-hidden="true"></i>
       <div class="messages">
-        <div class="step-message"><p>:SC_ngayNhan = 2027-05-23</p>
- </div><div class="step-message"><p>:SC_ngayTra = 2027-05-24</p>
+        <div class="step-message"><p>:SC_ngayNhan = 2027-03-20</p>
+ </div><div class="step-message"><p>:SC_ngayTra = 2027-03-21</p>
  </div>
       </div>
     </div>
@@ -22212,7 +25063,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -22667,7 +25518,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -23534,6 +26385,79 @@
   
 
   
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do scenario vừa tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+    <div class="message-container">
+      <i class="fa fa-minus-square" aria-hidden="true"></i>
+      <div class="messages">
+        <div class="step-message"><p>Đã xóa 1 booking của scenario này</p>
+ </div>
+      </div>
+    </div>
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
   
 
   

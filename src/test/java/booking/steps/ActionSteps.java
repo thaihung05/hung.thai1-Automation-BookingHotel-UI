@@ -2,6 +2,7 @@ package booking.steps;
 
 import booking.driver.Browser;
 import booking.pages.WebPage;
+import booking.support.CreatedBookings;
 import booking.support.Variables;
 import com.thoughtworks.gauge.Step;
 import com.thoughtworks.gauge.Table;
@@ -28,6 +29,27 @@ public class ActionSteps {
         page().open(path);
     }
 
+    @Step("mở trang chủ")
+    public void openHome() {
+        page().open("/");
+        page().waitVisible(WebPage.bookNow("1"));
+    }
+
+    @Step("nhập ngày <nhãn> bằng <ngày>")
+    public void typeDate(String label, String date) {
+        page().typeDate(WebPage.inputOf(label), Variables.dateOf(date));
+    }
+
+    @Step("chờ trang trả danh sách phòng")
+    public void waitForRooms() {
+        page().waitForSearchResponse();
+    }
+
+    @Step("bấm Book now của phòng <phòng>")
+    public void clickBookNow(String roomId) {
+        page().click(WebPage.bookNow(roomId));
+    }
+
     @Step("bấm vào button <chữ trên nút>")
     public void click(String label) {
         rememberAlerts();
@@ -43,6 +65,7 @@ public class ActionSteps {
     @Step("nhập ô <ô> bằng <giá trị>")
     public void type(String field, String value) {
         page().type(WebPage.field(field), Variables.valueOf(value));
+        CreatedBookings.rememberTyped(Variables.valueOf(value));
     }
 
     @Step("chờ hiển thị ô <ô>")

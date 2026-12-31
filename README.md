@@ -6,53 +6,54 @@ Công cụ: Gauge, Java 17, Selenium 4, Maven, Chrome.
 
 ## Phạm vi kiểm thử
 
-Mỗi file spec là một kết quả mong đợi, mỗi scenario trong file là một tình huống dẫn đến kết quả đó. Mã UI-xx là mã trong test design, tra theo bảng dưới.
-
-| File spec | Mã | Scenario |
-|---|---|---|
-| Đặt phòng thành công (`booking_success.spec`) | UI-01 | Khi thông tin hợp lệ |
-| Đặt phòng thành công (`booking_success.spec`) | UI-02 | Khi độ dài đúng bằng giới hạn |
-| Đặt phòng thành công (`booking_success.spec`) | UI-05 | Khi sửa thông tin sai rồi gửi lại |
-| Đặt phòng thành công (`booking_success.spec`) | UI-08 | Khi bấm gửi nhiều lần, chỉ tạo một booking |
-| Đặt phòng thành công (`booking_success.spec`) | UI-10 | Khi liền ngày với khách khác |
-| Đặt phòng thất bại (`booking_fail.spec`) | UI-03 | Khi để trống thông tin khách |
-| Đặt phòng thất bại (`booking_fail.spec`) | UI-04 | Khi thông tin khách không hợp lệ |
-| Đặt phòng thất bại (`booking_fail.spec`) | UI-09 | Khi phòng vừa được khách khác đặt |
-| Đặt phòng thất bại (`booking_fail.spec`) | UI-11 | Khi ngày trả không sau ngày nhận |
-| Không tạo booking khi khách hủy (`booking_cancel.spec`) | UI-06 | Khi khách hủy trước khi gửi |
-| Không tạo booking khi khách hủy (`booking_cancel.spec`) | UI-06 | Khi khách hủy sau khi form báo lỗi |
-| Hiển thị đúng tổng tiền (`booking_price.spec`) | UI-07 | Khi ở một hoặc nhiều đêm |
-
-Không nằm trong phạm vi: sai method, sai header, sai kiểu JSON và cấu trúc response, vì khách không thao tác được những phần này trên giao diện.
+| File spec | Scenario |
+|---|---|
+| Đặt phòng thành công (`booking_success.spec`) | Khi thông tin hợp lệ |
+| Đặt phòng thành công (`booking_success.spec`) | Khi chọn ngày và phòng từ trang chủ |
+| Đặt phòng thành công (`booking_success.spec`) | Khi độ dài đúng bằng giới hạn |
+| Đặt phòng thành công (`booking_success.spec`) | Khi sửa thông tin sai rồi gửi lại |
+| Đặt phòng thành công (`booking_success.spec`) | Khi bấm gửi nhiều lần, chỉ tạo một booking |
+| Đặt phòng thành công (`booking_success.spec`) | Khi liền ngày với khách khác |
+| Đặt phòng thất bại (`booking_fail.spec`) | Khi để trống thông tin khách |
+| Đặt phòng thất bại (`booking_fail.spec`) | Khi thông tin khách không hợp lệ |
+| Đặt phòng thất bại (`booking_fail.spec`) | Khi phòng vừa được khách khác đặt |
+| Đặt phòng thất bại (`booking_fail.spec`) | Khi ngày trả không sau ngày nhận |
+| Không tạo booking (`booking_cancel.spec`) | Khi khách hủy trước khi gửi |
+| Không tạo booking (`booking_cancel.spec`) | Khi khách hủy sau khi form báo lỗi |
+| Hiển thị đúng tổng tiền (`booking_price.spec`) | Khi ở một hoặc nhiều đêm |
+| Không hiển thị phòng (`booking_search.spec`) | Khi tìm theo ngày trùng với khách khác |
 
 ## Kết quả thực thi
 
-Báo cáo đầy đủ ở [`bao-cao/index.html`](bao-cao/index.html) (tải repo về rồi mở bằng trình duyệt).
+Báo cáo đầy đủ ở [`bao-cao/index.html`](bao-cao/index.html).
 
 | Tổng | Pass | Fail |
 |---|---|---|
-| 12 scenario | 9 (hoặc 8) | 3 (hoặc 4) |
+| 14 scenario | 10 (hoặc 9) | 4 (hoặc 5) |
 
-UI-09, UI-10 và UI-11 luôn fail. UI-08 lúc pass lúc fail, nên số lượng có thể lệch một ca giữa các lần chạy.
+Bốn scenario luôn fail, một scenario lúc pass lúc fail, nên số lượng có thể lệch một ca giữa các lần chạy. Tất cả đều do bug của trang web, xem bảng dưới.
 
-UI-06 có hai scenario (hủy trước khi gửi, hủy sau khi báo lỗi) nên 11 mã thành 12 scenario. Trong báo cáo, ô "Total scenario" ghi 35 vì Gauge đếm từng dòng dữ liệu, còn ô Passed và Failed đếm theo scenario.
+Trong báo cáo, ô "Total scenario" ghi 38 vì Gauge đếm từng dòng dữ liệu, còn ô Passed và Failed đếm theo scenario.
 
 ### Các scenario fail do bug của trang web
 
-Tất cả cùng một biểu hiện: web từ chối yêu cầu (API trả 409) nhưng giao diện không báo lỗi mà bị sập, hiện "This page couldn't load".
-
-| Mã | Khi nào xảy ra | Mong đợi | Thực tế |
+| Scenario | Khi nào xảy ra | Mong đợi | Thực tế |
 |---|---|---|---|
-| UI-09 | Khách thứ hai gửi khi phòng vừa bị khách thứ nhất đặt | Form vẫn mở và báo phòng không còn trống | Trang sập |
-| UI-10, dòng 2 | Khách sau trả phòng đúng ngày khách trước nhận | Đặt thành công vì không trùng đêm nào | API trả 409, trang sập |
-| UI-11 | Ngày trả trùng hoặc trước ngày nhận | Form vẫn mở và báo ngày không hợp lệ | Trang sập |
-| UI-08, không phải lần nào cũng xảy ra | Khách bấm gửi hai lần liên tiếp | Hiện Booking Confirmed, chỉ có một booking | Trang sập dù booking đã được tạo |
+| `booking_fail.spec`: Khi phòng vừa được khách khác đặt | Khách thứ hai gửi khi phòng vừa bị khách thứ nhất đặt | Form vẫn mở và báo phòng không còn trống | Trang sập |
+| `booking_fail.spec`: Khi ngày trả không sau ngày nhận | Ngày trả trùng hoặc trước ngày nhận | Form vẫn mở và báo ngày không hợp lệ | Trang sập |
+| `booking_success.spec`: Khi liền ngày với khách khác, dòng 2 | Khách sau trả phòng đúng ngày khách trước nhận | Đặt thành công vì không trùng đêm nào | API trả 409, trang sập |
+| `booking_success.spec`: Khi bấm gửi nhiều lần, chỉ tạo một booking | Khách bấm gửi hai lần liên tiếp, không phải lần nào cũng xảy ra | Hiện Booking Confirmed, chỉ có một booking | Trang sập dù booking đã được tạo |
+| `booking_search.spec`: Khi tìm theo ngày trùng với khách khác, dòng 2 | Khoảng ngày tìm chỉ trùng một phần với booking đã có | Phòng không có trong danh sách | Phòng vẫn hiện trong danh sách |
 
-UI-10 còn cho thấy một bug khác: web coi hai khách liền ngày là trùng lịch khi khách sau ở trước, nhưng lại cho đặt khi khách sau ở ngay sau.
+**Trang bị sập:** bốn scenario đầu có cùng biểu hiện. Web từ chối yêu cầu (API trả 409) nhưng giao diện không báo lỗi mà hiện "This page couldn't load".
 
-UI-08 không ổn định vì bấm hai lần sẽ gửi hai yêu cầu, một nhận 201 và một nhận 409. Nếu 409 về trước thì trang sập, nếu 201 về trước thì trang hiện đúng. Thử riêng 10 lần thì 3 lần sập, đều là 409 về trước. Đây là bug của web, không phải do test chờ chưa đủ.
+**Khi liền ngày với khách khác:** web coi hai khách liền ngày là trùng lịch khi khách sau ở trước, nhưng lại cho đặt khi khách sau ở ngay sau.
 
-Kết quả mong đợi được giữ nguyên theo test design, không sửa test cho pass. Bốn scenario này có tag `known-bug`.
+**Khi bấm gửi nhiều lần:** bấm hai lần sẽ gửi hai yêu cầu, một nhận 201 và một nhận 409. Nếu 409 về trước thì trang sập, nếu 201 về trước thì trang hiện đúng. Thử riêng 10 lần thì 3 lần sập, đều là 409 về trước. Đây là bug của web, không phải do test chờ chưa đủ.
+
+**Khi tìm theo ngày trùng với khách khác:** khi thử các kiểu trùng, web chỉ ẩn phòng nếu cả booking nằm trọn trong khoảng ngày tìm. Trùng một phần ở đầu hoặc ở cuối thì phòng vẫn hiện.
+
+Kết quả mong đợi được giữ nguyên theo test design, không sửa test cho pass. Năm scenario này có tag `known-bug`.
 
 ## Cài đặt trên Windows
 
@@ -84,7 +85,7 @@ Chạy trong thư mục chứa `pom.xml`:
 | Mục đích | Lệnh |
 |---|---|
 | Chạy tất cả | `mvn test` |
-| Chạy nhanh các luồng chính (UI-01, UI-07) | `mvn test "-Dtags=smoke"` |
+| Chạy nhanh các luồng chính | `mvn test "-Dtags=smoke"` |
 | Chạy các ca đặt phòng thành công | `mvn test "-Dtags=success"` |
 | Chạy các ca đặt phòng thất bại | `mvn test "-Dtags=fail"` |
 | Bỏ qua các ca đang vướng bug | `mvn test "-Dtags=!known-bug"` |
@@ -99,7 +100,7 @@ Tag là nhãn nhóm, dùng để chọn nhiều scenario cùng loại khi chạy
 | Vị trí | Tag | Ý nghĩa |
 |---|---|---|
 | Spec | `ui`, `booking` | Loại test và module |
-| Spec | `success`, `fail`, `cancel` | Kết quả của nhóm scenario |
+| Spec | `success`, `fail`, `cancel`, `search` | Kết quả của nhóm scenario |
 | Scenario | `smoke` | Luồng chính, chạy nhanh để biết trang còn dùng được |
 | Scenario | `known-bug` | Đang fail hoặc không ổn định do bug của web |
 
@@ -108,17 +109,18 @@ Báo cáo sau mỗi lần chạy: mở `reports/html-report/index.html` bằng t
 ## Cấu trúc mã nguồn
 
 ```
+concept/
+  booking_form.cpt              Hành động của khách: tìm phòng, mở trang, nhập thông tin, gửi, hủy
+  booking_verify.cpt            Kiểm tra kết quả: thành công, bị từ chối, bảng giá
 specs/                          Test scenario, mỗi dòng * là một bước nghiệp vụ
-  concepts/
-    booking_form.cpt            Hành động của khách: mở trang, nhập thông tin, gửi, hủy
-    booking_verify.cpt          Kiểm tra kết quả: thành công, bị từ chối, bảng giá
 env/                            Cấu hình: địa chỉ web, thời gian chờ, chạy ẩn
 src/test/java/booking/
   steps/ActionSteps             Step thao tác nhỏ: mở, bấm, nhập, chờ
   steps/VerificationSteps       Step kiểm tra thứ đang hiện trên trang
   steps/CalendarSteps           Step chọn ngày trống, tính ngày, kiểm tra lịch phòng
+  steps/TeardownSteps           Step xóa booking sau mỗi scenario
   pages/                        Locator và cách thao tác trên trang, trên lịch
-  support/                      Cấu hình, biến :SC_, tìm ngày còn trống
+  support/                      Cấu hình, biến :SC_, tìm ngày còn trống, gọi API để xóa booking
   driver/                       Mở, đóng Chrome và chụp ảnh khi fail
 bao-cao/                        Báo cáo của lần chạy nộp bài
 ```
@@ -137,6 +139,7 @@ Cụm bước lặp lại ở nhiều scenario được gom thành concept lớn
 
 | Concept | Gồm |
 |---|---|
+| `tìm phòng trống từ ... đến ...` | Mở trang chủ, nhập ngày nhận và ngày trả, bấm Check Availability |
 | `mở form đặt phòng <phòng> từ ... đến ...` | Mở trang phòng, mở form |
 | `gửi yêu cầu đặt phòng cho khách tên ...` | Nhập thông tin khách, gửi |
 | `đặt thành công phòng ... cho khách ...` | Mở form, gửi, kiểm tra thành công. Dùng để tạo sẵn booking của khách khác |
@@ -145,10 +148,24 @@ Cụm bước lặp lại ở nhiều scenario được gom thành concept lớn
 
 Tên bắt đầu bằng `:SC_`, ví dụ `:SC_ngayNhan`, là biến lưu ngày đã chọn, chỉ dùng trong một scenario.
 
-## Vì sao chạy lại được nhiều lần
+## Dọn dữ liệu test (teardown)
 
-- Trang web dùng chung với người khác, nên mỗi scenario chọn ngẫu nhiên một khoảng ngày rồi xem lịch để chắc là phòng còn trống. Đêm của ngày trả cũng phải trống, để bug ở UI-10 không làm các scenario khác fail theo. Khoảng ngày đã dùng được ghi trong báo cáo.
-- Mỗi scenario mở Chrome mới, không dùng lại dữ liệu của scenario khác.
-- Code chờ đến khi element sẵn sàng (explicit wait), không dùng `Thread.sleep`.
+Cuối mỗi file spec có thể tạo booking có khối teardown, nằm dưới dòng gạch `___`:
 
-Lưu ý: chạy test sẽ tạo booking thật trên trang demo. Dữ liệu khách trong bài đều là giả.
+```
+___
+* xóa các booking do scenario vừa tạo
+```
+
+- Gauge chạy khối này sau **mỗi** scenario và sau mỗi dòng dữ liệu, kể cả khi scenario fail.
+- Step đăng nhập admin qua API, tìm và xóa booking do scenario vừa tạo. Chỉ xóa booking khớp cả ba: đúng phòng, ngày nằm trong khoảng còn trống mà scenario đã chọn, họ tên là họ tên scenario đã nhập. Booking của người khác không bị đụng tới.
+- Dọn không được thì báo cáo ghi dòng "CẢNH BÁO", kết quả pass hoặc fail của scenario không đổi.
+
+Tài khoản admin không để trong repo. Trước khi chạy, tạo file `env/default/admin.properties` (đã có trong `.gitignore`):
+
+```
+admin_username = <tên đăng nhập>
+admin_password = <mật khẩu>
+```
+
+Thiếu file này thì test vẫn chạy bình thường, chỉ không xóa được booking. Dữ liệu khách trong bài đều là giả.

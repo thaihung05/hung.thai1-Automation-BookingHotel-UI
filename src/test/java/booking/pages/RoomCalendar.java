@@ -78,7 +78,7 @@ public class RoomCalendar {
     }
 
     private static int columnsOf(WebElement segment) {
-        String style = segment.getDomAttribute("style"); // ví dụ: flex-basis: 42.8571%; ...
+        String style = segment.getDomAttribute("style");
         String percent = style.replaceAll("(?s).*flex-basis:\\s*([0-9.]+)%.*", "$1");
         return (int) Math.round(Double.parseDouble(percent) * 7 / 100);
     }

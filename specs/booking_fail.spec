@@ -74,3 +74,6 @@ tags: known-bug
 * gửi yêu cầu đặt phòng cho khách tên "Minh" họ "Nguyen" email "minh@example.com" điện thoại "09012345678"
 * kiểm tra đặt phòng bị từ chối
 * kiểm tra lịch phòng "2" còn trống từ ":SC_ngayDau" đến ":SC_ngayCuoi"
+
+___
+* xóa các booking do scenario vừa tạo
