@@ -29,27 +29,30 @@ Báo cáo đầy đủ ở [`bao-cao/index.html`](bao-cao/index.html).
 
 | Tổng | Pass | Fail |
 |---|---|---|
-| 14 scenario | 10 (hoặc 9) | 4 (hoặc 5) |
+| 14 scenario | 9 | 5 |
 
-Bốn scenario luôn fail, một scenario lúc pass lúc fail, nên số lượng có thể lệch một ca giữa các lần chạy. Tất cả đều do bug của trang web, xem bảng dưới.
+5 scenario fail đều do bug của trang web:
+
+- **4 scenario luôn fail.**
+- **1 scenario flaky:** "Khi bấm gửi nhiều lần, chỉ tạo một booking". Flaky nghĩa là cùng một test, code không đổi, nhưng lần pass lần fail. Trong lần chạy này scenario này fail.
 
 Trong báo cáo, ô "Total scenario" ghi 38 vì Gauge đếm từng dòng dữ liệu, còn ô Passed và Failed đếm theo scenario.
 
 ### Các scenario fail do bug của trang web
 
-| Scenario | Khi nào xảy ra | Mong đợi | Thực tế |
-|---|---|---|---|
-| `booking_fail.spec`: Khi phòng vừa được khách khác đặt | Khách thứ hai gửi khi phòng vừa bị khách thứ nhất đặt | Form vẫn mở và báo phòng không còn trống | Trang sập |
-| `booking_fail.spec`: Khi ngày trả không sau ngày nhận | Ngày trả trùng hoặc trước ngày nhận | Form vẫn mở và báo ngày không hợp lệ | Trang sập |
-| `booking_success.spec`: Khi liền ngày với khách khác, dòng 2 | Khách sau trả phòng đúng ngày khách trước nhận | Đặt thành công vì không trùng đêm nào | API trả 409, trang sập |
-| `booking_success.spec`: Khi bấm gửi nhiều lần, chỉ tạo một booking | Khách bấm gửi hai lần liên tiếp, không phải lần nào cũng xảy ra | Hiện Booking Confirmed, chỉ có một booking | Trang sập dù booking đã được tạo |
-| `booking_search.spec`: Khi tìm theo ngày trùng với khách khác, dòng 2 | Khoảng ngày tìm chỉ trùng một phần với booking đã có | Phòng không có trong danh sách | Phòng vẫn hiện trong danh sách |
+| Scenario | Loại | Khi nào xảy ra | Mong đợi | Thực tế |
+|---|---|---|---|---|
+| `booking_fail.spec`: Khi phòng vừa được khách khác đặt | Luôn fail | Khách thứ hai gửi khi phòng vừa bị khách thứ nhất đặt | Form vẫn mở và báo phòng không còn trống | Trang sập |
+| `booking_fail.spec`: Khi ngày trả không sau ngày nhận | Luôn fail | Ngày trả trùng hoặc trước ngày nhận | Form vẫn mở và báo ngày không hợp lệ | Trang sập |
+| `booking_success.spec`: Khi liền ngày với khách khác, dòng 2 | Luôn fail | Khách sau trả phòng đúng ngày khách trước nhận | Đặt thành công vì không trùng đêm nào | API trả 409, trang sập |
+| `booking_success.spec`: Khi bấm gửi nhiều lần, chỉ tạo một booking | Flaky | Khách bấm gửi hai lần liên tiếp | Hiện Booking Confirmed, chỉ có một booking | Trang sập dù booking đã được tạo |
+| `booking_search.spec`: Khi tìm theo ngày trùng với khách khác, dòng 2 | Luôn fail | Khoảng ngày tìm chỉ trùng một phần với booking đã có | Phòng không có trong danh sách | Phòng vẫn hiện trong danh sách |
 
 **Trang bị sập:** bốn scenario đầu có cùng biểu hiện. Web từ chối yêu cầu (API trả 409) nhưng giao diện không báo lỗi mà hiện "This page couldn't load".
 
 **Khi liền ngày với khách khác:** web coi hai khách liền ngày là trùng lịch khi khách sau ở trước, nhưng lại cho đặt khi khách sau ở ngay sau.
 
-**Khi bấm gửi nhiều lần:** bấm hai lần sẽ gửi hai yêu cầu, một nhận 201 và một nhận 409. Nếu 409 về trước thì trang sập, nếu 201 về trước thì trang hiện đúng. Thử riêng 10 lần thì 3 lần sập, đều là 409 về trước. Đây là bug của web, không phải do test chờ chưa đủ.
+**Khi bấm gửi nhiều lần (flaky):** bấm hai lần sẽ gửi hai yêu cầu, một nhận 201 và một nhận 409. Nếu 409 về trước thì trang sập và test fail, nếu 201 về trước thì trang hiện đúng và test pass. Thử riêng 10 lần thì 3 lần sập, đều là 409 về trước. Đây là bug của web, không phải do test chờ chưa đủ.
 
 **Khi tìm theo ngày trùng với khách khác:** khi thử các kiểu trùng, web chỉ ẩn phòng nếu cả booking nằm trọn trong khoảng ngày tìm. Trùng một phần ở đầu hoặc ở cuối thì phòng vẫn hiện.
 
@@ -102,7 +105,7 @@ Tag là nhãn nhóm, dùng để chọn nhiều scenario cùng loại khi chạy
 | Spec | `ui`, `booking` | Loại test và module |
 | Spec | `success`, `fail`, `cancel`, `search` | Kết quả của nhóm scenario |
 | Scenario | `smoke` | Luồng chính, chạy nhanh để biết trang còn dùng được |
-| Scenario | `known-bug` | Đang fail hoặc không ổn định do bug của web |
+| Scenario | `known-bug` | Luôn fail hoặc flaky do bug của web |
 
 Báo cáo sau mỗi lần chạy: mở `reports/html-report/index.html` bằng trình duyệt. Bước nào fail sẽ có ảnh chụp trang web lúc đó.
 
